@@ -4,7 +4,7 @@ const initialExpenses = [
   { id: 1, name: "Lunch", category: "Food", amount: 250, icon: "🍔" },
   { id: 2, name: "Bus Pass", category: "Transport", amount: 120, icon: "🚌" },
   { id: 3, name: "Coffee", category: "Food", amount: 150, icon: "☕" },
-  { id: 4, name: "Study Material", category: "Education", amount: 500, icon: "📚" },
+  { id: 4, name: "Stationary", category: "Education", amount: 500, icon: "📚" },
 ]
 
 const categoryIcons = {
@@ -258,8 +258,8 @@ function App() {
                   {percentage < 50
                     ? "You're spending responsibly. Keep it up!"
                     : percentage < 80
-                    ? "You're halfway through your budget. Watch your spending."
-                    : "You're close to your budget limit. Time to slow down!"}
+                      ? "You're halfway through your budget. Watch your spending."
+                      : "You're close to your budget limit. Time to slow down!"}
                 </p>
               </div>
             </div>
